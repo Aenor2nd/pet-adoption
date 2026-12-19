@@ -1,0 +1,435 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    font-size: 16px;
+    color: #294d48;
+    background: #f1f9f7;
+}
+
+/* HEADER */
+header {
+    background-color: #01564c;
+    color: white;
+    text-align: center;
+    padding: 18px 15px 12px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #d4e9e4;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 5px;
+    font-size: 14px;
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: white;
+    color: #00695c;
+}
+
+/* MAIN CONTENT */
+.container {
+    max-width: 1000px;
+    width: 90%;
+    margin: 30px auto;
+    min-height: 450px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #00695c;
+}
+
+h3 {
+    font-size: 18px;
+    color: #437b6c;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+    color: #647d77;
+}
+
+.section-title {
+    color: #00695c;
+    font-size: 20px;
+    border-bottom: 2px solid #d5e5df;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* HOME PAGE HERO */
+.hero {
+    background: #e0f2ef;
+    border: 2px solid #acd7d0;
+    border-radius: 8px;
+    padding: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 14px;
+    margin: 10px 0;
+   
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #e8750a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #c35b00;
+}
+
+/* PET OF THE MONTH */
+.featured {
+    background: white;
+    border: 2px solid #f07110;
+    border-radius: 8px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.featured-label {
+    display: inline-block;
+    background: #fff3e0;
+    color: #ed7200;
+    border: 2px solid #ffbd66;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.pet-avatar {
+    width: 100px;
+    height: 100px;
+    min-width: 100px;
+    border-radius: 50%;
+    background: #f9edd5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    border: 2px solid #73d3e4;
+}
+
+.featured-info h3 {
+    border: none;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.featured-info p {
+    font-size: 11px;
+    margin: 8px 0;
+}
+
+/* NORMAL PET TAGS */
+.tag {
+    display: inline-block;
+    background: #cfcfcf;
+    color: #353434;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 13px;
+    margin: 4px 2px;
+}
+
+/* FEATURED PET LABEL */
+.featured-label {
+    display: inline-block;
+    background-color: #fff3e0;
+    color: #ed7200;
+    border: 2px solid #ffbd66;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 12px;
+}
+
+th {
+    background: #b8dfd9;
+    color: #245d54;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #dce9e5;
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background: #f6faf9;
+}
+
+/* ADOPTABLE PETS GRID */
+
+/* PET GRID */
+.pet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 900px;
+    width: 100%;
+    margin: 25px auto;
+    
+}
+
+.pet-card {
+    background: white;
+    border: 2px solid #dce9e5;
+    border-radius: 10px;
+    padding: 22px 15px;
+    min-height: 320px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.05);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.pet-card .pet-avatar {
+    width: 85px;
+    height: 85px;
+    min-width: 85px;
+    margin: 0 auto 12px;
+    font-size: 38px;
+    flex-shrink: 0;
+}
+
+.pet-card h3 {
+    margin: 5px 0 8px;
+    padding: 0;
+}
+
+.pet-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 6px 0;
+}
+
+
+.pet-card .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+    padding: 10px;
+    background: #00796b;
+}
+
+.pet-card .btn:hover {
+    background: #004d40;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 750px) {
+    .pet-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .pet-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CARE PAGE */
+.care-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.care-card {
+    background: white;
+    border: 1px solid #dce8e4;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.04);
+}
+.care-card ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.care-card ol {
+    padding-left: 20px;
+}
+
+.care-card h3 {
+    font-size: 16px;
+}
+
+/* Dotted border for UL */
+.care-card ul li {
+    font-size: 12px;
+    line-height: 1.6;
+    padding: 9px 0;
+    border-bottom: 1px dashed #66a083;
+}
+
+/* Solid border for OL */
+.care-card ol li {
+    font-size: 12px;
+    line-height: 1.6;
+    padding: 9px 0;
+    border-bottom: 1px solid #edf1ef;
+}
+/* ADOPTION FORM */
+.form-box {
+    background: white;
+    border: 1px solid #dce8e4;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.05);
+}
+
+.form-box label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 14px 0 6px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd8d4;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    background: #fff;
+}
+
+.form-box input[type="radio"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+.radio-group {
+    background: #f3f9f7;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.radio-group label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 20px;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #e8750a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #005548;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 11px;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+    .pet-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .care-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 3px 1px;
+        padding: 7px;
+    }
+}
+
+@media (max-width: 400px) {
+    .pet-grid {
+        grid-template-columns: 1fr;
+    }
+}

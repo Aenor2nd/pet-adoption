@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption Inquiry - Happy Paws</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 Happy Paws Animal Shelter</div>
+    <p class="subtitle">Rescuing Hearts & Finding Forever Homes Since 2018</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pets.html">Adoptable Pets</a>
+        <a href="care.html">Pet Care Tips</a>
+        <a href="adoption.html" class="active">Adoption Inquiry</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h2 class="section-title">Adoption Inquiry Form</h2>
+
+    <p class="description">
+        Interested in giving one of our rescues a forever home?
+        Fill out the short application below and our adoption
+        coordinator will contact you within 24 hours.
+    </p>
+
+    <form class="form-box" action="#" method="post">
+
+        <label for="fullname">Your Full Name:</label>
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="e.g., Jordan Taylor"
+            required
+        >
+
+        <label for="email">Email Address:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g., jordan@example.com"
+            required
+        >
+
+        <label for="pet">Which Pet Would You Like to Adopt?</label>
+
+        <select id="pet" name="pet" required>
+            <option value="Barnaby">Barnaby (Golden Mix - Dog)</option>
+            <option value="Mochi">Mochi (Orange Tabby - Cat)</option>
+            <option value="Daisy">Daisy (Beagle Mix - Dog)</option>
+            <option value="Luna">Luna (Russian Blue Mix - Cat)</option>
+            <option value="Max">Max (Labrador Shepherd - Dog)</option>
+            <option value="Cleo">Cleo (Calico Kitten - Cat)</option>
+        </select>
+
+        <label>Your Housing Type:</label>
+
+        <div class="radio-group">
+            <input
+                type="radio"
+                id="house"
+                name="housing"
+                value="House with Yard"
+                required
+            >
+            <label for="house">House with Yard</label>
+
+            <input
+                type="radio"
+                id="apartment"
+                name="housing"
+                value="Apartment"
+            >
+            <label for="apartment">Apartment</label>
+        </div>
+
+        <label for="notes">Pet Experience & Home Notes:</label>
+
+        <textarea
+            id="notes"
+            name="notes"
+            rows="5"
+            placeholder="Tell us about any current pets, family members, or why you'd love to adopt this pet..."
+        ></textarea>
+
+        <button type="submit" class="submit-btn">
+            Submit Adoption Application
+        </button>
+
+    </form>
+
+</main>
+
+<footer>
+    © 2026 Happy Paws Animal Shelter & Pet Adoption Center
+    | 450 Willow Creek Road | Adopt, Don't Shop
+</footer>
+
+</body>
+</html>
